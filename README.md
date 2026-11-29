@@ -44,7 +44,7 @@ Output: products.json, max 200 items
 
 ### Quick install (all supported tools)
 ```bash
-git clone https://github.com/USERNAME/trawl.git
+git clone https://github.com/zifer77/trawl
 cd trawl
 ./install.sh
 ```

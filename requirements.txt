@@ -1,0 +1,17 @@
+requests
+httpx[http2]
+aiohttp
+curl_cffi
+cloudscraper
+beautifulsoup4
+lxml
+playwright
+playwright-stealth
+selenium
+undetected-chromedriver
+ddddocr
+SpeechRecognition
+redis
+rq
+celery
+mitmproxy
